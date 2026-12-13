@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="รายละเอียดเกม คู่มือ และเทคนิคบน GAMEHUB">
+  <title>รายละเอียดเกม — GAMEHUB</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">G</span> GAMEHUB</a>
+    <nav><a href="index.html#home">หน้าแรก</a><a class="active" href="index.html#games">เกมทั้งหมด</a><a href="index.html#guides">คู่มือ</a><a href="index.html#tools">เครื่องมือ</a></nav>
+    <button class="menu-btn" id="menuBtn" aria-label="เปิดเมนู">☰</button>
+  </header>
+  <main class="game-detail-page">
+    <a class="back-link" href="index.html#games">← กลับไปหน้าเกมทั้งหมด</a>
+    <section class="detail-hero">
+      <div class="detail-emoji" id="detailEmoji">🎮</div>
+      <div><span class="eyebrow" id="detailCategory">GAME CATEGORY</span><h1 id="detailName">กำลังโหลดเกม...</h1><p id="detailDescription"></p><div class="detail-meta"><span id="detailPlatform"></span><span>ข้อมูลและคู่มือจาก GAMEHUB</span></div></div>
+    </section>
+    <section class="detail-section">
+      <span class="eyebrow">ABOUT THE GAME</span><h2>เกี่ยวกับเกมนี้</h2><p id="detailOverview" class="overview-text"></p>
+    </section>
+    <section class="detail-section">
+      <span class="eyebrow">START HERE</span><h2>เทคนิคเบื้องต้น</h2><ul id="detailTips" class="tips-list"></ul>
+    </section>
+    <section class="detail-section">
+      <span class="eyebrow">GUIDES & ARTICLES</span><h2>คู่มือที่เกี่ยวข้อง</h2><div id="detailGuides" class="guide-grid"></div>
+    </section>
+    <section class="detail-section related-tools">
+      <span class="eyebrow">TOOLS</span><h2>เครื่องมือสำหรับเกมนี้</h2><p>เครื่องมือเฉพาะเกมจะทยอยเพิ่มในรุ่นถัดไป</p><a class="button button-primary" href="index.html#tools">ดูเครื่องมือทั้งหมด</a>
+    </section>
+  </main>
+  <footer><a class="brand" href="index.html"><span class="brand-mark">G</span> GAMEHUB</a><p>แพลตฟอร์มข้อมูลเกมที่สร้างขึ้นเพื่อผู้เล่น</p><small>ชื่อเกมและเครื่องหมายการค้าเป็นของเจ้าของสิทธิ์</small></footer>
+  <script src="games-data.js"></script><script src="game-detail.js"></script>
+</body>
+</html>
