@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="GAMEHUB ศูนย์รวมข่าวสาร ไอเทม และช่องทางเติมเกมสำหรับเกมเมอร์">
+  <title>GAMEHUB — เติมเกมและไอเทมสำหรับเกมเมอร์</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="announcement">🎮 GAMEHUB — พื้นที่รวมเกมที่คุณชอบไว้ในที่เดียว</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="GAMEHUB หน้าแรก"><span class="brand-mark">G</span><span>GAME<span class="accent">HUB</span><small>PLAY MORE. PAY SMART.</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู">☰</button>
+    <nav id="mainNav">
+      <a href="#home" class="nav-link active">หน้าแรก</a>
+      <a href="#games" class="nav-link">เกมทั้งหมด</a>
+      <a href="#store" class="nav-link">ร้านค้า</a>
+      <a href="#how" class="nav-link">วิธีใช้งาน</a>
+    </nav>
+    <a class="header-cta" href="#store">เลือกเกมเลย <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR GAMING DESTINATION</div>
+        <h1>เติมเกมให้สุด<br><span class="gradient-text">สนุกได้ทุกวัน</span></h1>
+        <p>รวมเกมยอดนิยม ช่องทางเติมเกม และไอเทมที่เกมเมอร์กำลังมองหา เลือกเกมที่ใช่แล้วไปต่อได้เลย</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#games">ค้นหาเกมของคุณ <span>→</span></a>
+          <a class="btn btn-ghost" href="#how">เริ่มต้นใช้งาน</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>5+</strong><span>เกมยอดนิยม</span></div>
+          <div><strong>24/7</strong><span>เข้าชมเว็บไซต์</span></div>
+          <div><strong>100%</strong><span>เลือกดูได้ฟรี</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="ภาพตกแต่งเกมมิ่ง">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-core"><span class="core-symbol">Ｇ</span><b>LEVEL UP</b><small>YOUR GAME</small></div>
+        <div class="float-card card-one"><span>⚡</span><div><b>FAST</b><small>ค้นหาง่าย</small></div></div>
+        <div class="float-card card-two"><span>🎯</span><div><b>GAME ON</b><small>เลือกเกมโปรด</small></div></div>
+        <div class="spark spark-a">✦</div><div class="spark spark-b">✧</div>
+      </div>
+    </section>
+
+    <section class="ticker"><div>ROV <i>✦</i> FREE FIRE <i>✦</i> PUBG MOBILE <i>✦</i> ROBLOX <i>✦</i> VALORANT <i>✦</i> GAME ON <i>✦</i></div></section>
+
+    <section class="section-wrap section" id="games">
+      <div class="section-heading">
+        <div><div class="eyebrow">CHOOSE YOUR GAME</div><h2>เกมยอดนิยม <span class="accent">.</span></h2><p>เลือกเกมที่คุณเล่น เพื่อดูช่องทางและข้อมูลที่เกี่ยวข้อง</p></div>
+        <div class="search-box"><span>⌕</span><input id="gameSearch" type="search" placeholder="ค้นหาชื่อเกม..." aria-label="ค้นหาชื่อเกม"></div>
+      </div>
+      <div class="game-grid" id="gameGrid">
+        <article class="game-card" data-name="rov arena of valor"><div class="game-art art-rov"><span class="game-icon">⚔️</span><span class="game-tag">MOBA</span><b>ROV</b><small>ARENA OF VALOR</small></div><div class="game-info"><div><h3>ROV</h3><p>เติมคูปอง / ไอเทม</p></div><a href="#store" class="round-arrow" aria-label="ดู ROV">↗</a></div></article>
+        <article class="game-card" data-name="free fire ฟรีไฟร์"><div class="game-art art-ff"><span class="game-icon">🔥</span><span class="game-tag">BATTLE ROYALE</span><b>FREE FIRE</b><small>BOOYAH!</small></div><div class="game-info"><div><h3>Free Fire</h3><p>เพชรและไอเทม</p></div><a href="#store" class="round-arrow" aria-label="ดู Free Fire">↗</a></div></article>
+        <article class="game-card" data-name="pubg mobile พับจี"><div class="game-art art-pubg"><span class="game-icon">🪖</span><span class="game-tag">BATTLE ROYALE</span><b>PUBG</b><small>MOBILE</small></div><div class="game-info"><div><h3>PUBG Mobile</h3><p>UC และไอเทม</p></div><a href="#store" class="round-arrow" aria-label="ดู PUBG">↗</a></div></article>
+        <article class="game-card" data-name="roblox โรบล็อกซ์"><div class="game-art art-roblox"><span class="game-icon">▧</span><span class="game-tag">SANDBOX</span><b>ROBLOX</b><small>IMAGINE. CREATE.</small></div><div class="game-info"><div><h3>Roblox</h3><p>Robux และบัตรเติมเงิน</p></div><a href="#store" class="round-arrow" aria-label="ดู Roblox">↗</a></div></article>
+        <article class="game-card" data-name="valorant วาโลแรนต์"><div class="game-art art-val"><span class="game-icon">✕</span><span class="game-tag">TACTICAL FPS</span><b>VALORANT</b><small>DEFY THE LIMITS</small></div><div class="game-info"><div><h3>VALORANT</h3><p>VP และบัตรเติมเงิน</p></div><a href="#store" class="round-arrow" aria-label="ดู Valorant">↗</a></div></article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>ไม่พบเกมที่ค้นหา ลองพิมพ์ชื่อเกมอื่นดูนะ</p>
+    </section>
+
+    <section class="store-section" id="store">
+      <div class="section-wrap section">
+        <div class="section-heading">
+          <div><div class="eyebrow">GAMEHUB STORE</div><h2>ร้านค้า <span class="accent">.</span></h2><p>พื้นที่รวมช่องทางซื้อสินค้าและเติมเกมจากพาร์ตเนอร์</p></div>
+          <span class="coming-pill"><span></span> กำลังเตรียมเปิดให้บริการ</span>
+        </div>
+        <div class="store-panel">
+          <div class="store-icon">🛒</div>
+          <div class="store-text"><h3>กำลังเตรียมช่องทางซื้อที่เชื่อถือได้</h3><p>ขณะนี้ GAMEHUB ยังอยู่ระหว่างจัดหาพาร์ตเนอร์และตรวจสอบช่องทางจำหน่าย จึงยังไม่มีการรับชำระเงินหรือรับเติมเกมโดยตรง</p></div>
+          <div class="store-note"><b>เร็ว ๆ นี้</b><span>ลิงก์ร้านค้าและโปรโมชัน</span></div>
+        </div>
+        <div class="product-grid">
+          <div class="product-card"><span class="product-emoji">💎</span><div><b>แพ็กเกจเพชร / คูปอง</b><small>ROV · Free Fire</small></div><span class="status">เร็ว ๆ นี้</span></div>
+          <div class="product-card"><span class="product-emoji">🪙</span><div><b>เครดิตเกม</b><small>PUBG Mobile · Roblox</small></div><span class="status">เร็ว ๆ นี้</span></div>
+          <div class="product-card"><span class="product-emoji">🎟️</span><div><b>บัตรเติมเงิน / VP</b><small>Roblox · VALORANT</small></div><span class="status">เร็ว ๆ นี้</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section how-section" id="how">
+      <div class="section-heading"><div><div class="eyebrow">SIMPLE & EASY</div><h2>ใช้งานอย่างไร <span class="accent">?</span></h2><p>ขั้นตอนการใช้งานเว็บไซต์ GAMEHUB</p></div></div>
+      <div class="steps">
+        <div class="step"><span>01</span><div class="step-icon">🎮</div><h3>เลือกเกม</h3><p>ค้นหาและเลือกเกมที่คุณสนใจ</p></div>
+        <div class="step"><span>02</span><div class="step-icon">🛍️</div><h3>เลือกสินค้า</h3><p>ดูแพ็กเกจและช่องทางจำหน่ายที่เปิดให้บริการ</p></div>
+        <div class="step"><span>03</span><div class="step-icon">🔗</div><h3>ไปยังร้านค้า</h3><p>กดลิงก์เพื่อซื้อกับผู้ให้บริการโดยตรง</p></div>
+      </div>
+      <div class="notice"><span>ⓘ</span><p><b>หมายเหตุ:</b> GAMEHUB เป็นเว็บไซต์รวบรวมข้อมูลและช่องทางแนะนำสินค้าในระยะเริ่มต้น ไม่ใช่ผู้ให้บริการเติมเกมโดยตรง โปรดตรวจสอบชื่อร้านค้า ราคา และเงื่อนไขก่อนชำระเงินทุกครั้ง</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="section-wrap footer-inner"><a class="brand" href="#"><span class="brand-mark">G</span><span>GAME<span class="accent">HUB</span><small>PLAY MORE. PAY SMART.</small></span></a><p>© <span id="year"></span> GAMEHUB. All rights reserved.</p><a href="#home" class="back-top">กลับขึ้นด้านบน ↑</a></div>
+  </footer>
+  <script src="assets/script.js"></script>
+</body>
+</html>
